@@ -93,7 +93,7 @@ Ensure you have [Node.js](https://nodejs.org/) (v18+) or [Bun](https://bun.sh/) 
 
 1. Clone the repository or navigate to the workspace:
    ```bash
-   cd pokedex
+   cd pokedex-os
    ```
 
 2. Install dependencies:
