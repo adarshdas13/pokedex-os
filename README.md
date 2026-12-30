@@ -4,6 +4,10 @@ An authentic, retro-modern handheld Pokédex web encyclopedia powered by the [Po
 
 Experience the National Pokédex like a real Pokémon trainer with interactive device hardware styling, official animated sprites, real Pokémon audio cries, Dexter text-to-speech voice narration, complete base stat breakdowns, type battle matchups, and evolutionary trees across all 9 generations (1,025+ Pokémon).
 
+# Preview
+
+<img width="1469" height="871" alt="Screenshot 2026-12-30 at 11 41 41 AM" src="https://github.com/user-attachments/assets/ea953211-d0b2-46a1-b6f3-f5cb18121503" />
+
 ---
 
 ## ✨ Features
